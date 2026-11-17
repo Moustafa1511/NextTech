@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Launch Plan | NexTech Academy</title>
+  <meta name="description" content="Internal: launch gate checklist, 30-day roadmap, content rhythm, KPIs and risks for NexTech Academy.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#063F42">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="launch" data-title-key="title.launch">
+<main id="main">
+  <section class="page-hero">
+    <span class="cube c1" aria-hidden="true"></span>
+    <div class="container">
+      <span class="eyebrow" style="color:var(--lime)" data-i18n="launch.eyebrow">Team tool · Business</span>
+      <h1 data-i18n="launch.h1">Launch <em>Plan</em></h1>
+      <p data-i18n="launch.lead">From provisional name to public academy: the clearance gate, a 30-day preparation roadmap, the content rhythm and the numbers worth tracking.</p>
+    </div>
+  </section>
+
+  <section class="section" id="gate">
+    <div class="container" style="max-width:860px">
+      <h2 data-i18n="gate.h2">Launch gate: do not launch until the name is cleared</h2>
+      <p class="lead" data-i18n="gate.lead">NexTech is a provisional working name. Tick each item as it is genuinely completed; progress is saved in this browser only.</p>
+      <div class="progress mt" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="gbar"><i style="width:0%"></i></div>
+      <p class="muted" id="gtext" style="margin:8px 0 22px;font-weight:700"></p>
+      <ul class="gate-list" id="gates"></ul>
+      <div class="card" style="background:var(--teal);border:0;color:#fff;margin-top:18px">
+        <strong data-i18n="gate.rule">GATE: no public account launch, trademark filing or paid merchandise before clearance.</strong>
+        <p style="margin:8px 0 0;color:#CFE3DF;font-size:.95rem" data-i18n="gate.after">When every item is ticked, set <code>preLaunch: false</code> in <code>js/config.js</code> to remove the preview banner and allow search indexing. Until then, continue internal template work only.</p>
+      </div>
+      <button class="btn btn-outline btn-sm mt print-hide" id="greset" type="button" data-i18n="gate.reset">Reset checklist</button>
+    </div>
+  </section>
+
+  <section class="section alt" id="roadmap">
+    <div class="container">
+      <h2 data-i18n="road.h2">30-day design &amp; content roadmap</h2>
+      <div class="grid-4 mt">
+        <div class="week"><span class="tag">Week 1</span><h3 style="margin-top:12px" data-i18n="road.1.h">Foundations</h3><p data-i18n="road.1.p">Legal naming review, approved logo files, identity sign-off.</p></div>
+        <div class="week"><span class="tag">Week 2</span><h3 style="margin-top:12px" data-i18n="road.2.h">Kits</h3><p data-i18n="road.2.p">Social profiles, avatar and banner kits, 5 repeatable templates.</p></div>
+        <div class="week"><span class="tag">Week 3</span><h3 style="margin-top:12px" data-i18n="road.3.h">Content</h3><p data-i18n="road.3.p">Record 6 videos, design 6 posts, write course landing copy.</p></div>
+        <div class="week"><span class="tag">Week 4</span><h3 style="margin-top:12px" data-i18n="road.4.h">Quality</h3><p data-i18n="road.4.p">Accessibility QA, permissions, publishing schedule, review.</p></div>
+      </div>
+      <p class="muted mt" data-i18n="road.note">If the name is not legally cleared, continue internal template work but do not publish under NexTech. Replace the wordmark if a different name is chosen.</p>
+
+      <h3 class="mt-lg" data-i18n="phase.h">Three launch phases (from the brief)</h3>
+      <div class="grid-3 mt">
+        <div class="week"><span class="tag">17 Nov – 1 Dec 2026</span><h3 style="margin-top:12px" data-i18n="phase.1.h">1 · Awareness and trust</h3><p data-i18n="phase.1.p">Introduce the academy, explain the mission, educate parents. Public posting waits for name clearance, so use this phase for clearance and preparation.</p></div>
+        <div class="week"><span class="tag">2 Dec 2026 – Jan 2027</span><h3 style="margin-top:12px" data-i18n="phase.2.h">2 · Promotion and enrolment</h3><p data-i18n="phase.2.p">Announce the first course, collect leads, answer WhatsApp enquiries, test organic and paid campaigns once the academy can accept students.</p></div>
+        <div class="week"><span class="tag violet">Jan 2027 · see note</span><h3 style="margin-top:12px" data-i18n="phase.3.h">3 · First cohort</h3><p data-i18n="phase.3.p">Deliver an excellent first course, gather consented feedback, track attendance. Reported exam dates (9–21 Jan 2027) suggest a camp 23 Jan – 4 Feb and a term start on 6 Feb.</p></div>
+      </div>
+      <p class="mt"><a class="btn btn-teal btn-sm" href="business.html" data-i18n="phase.link">Open the full business model</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="content">
+    <div class="container">
+      <h2 data-i18n="rhythm.h2">Content pillars &amp; starter rhythm</h2>
+      <div class="grid-2 mt" style="gap:40px;align-items:start">
+        <div>
+          <div class="bar-row"><span data-i18n="pillar.1">AI Simply</span><div class="progress"><i style="width:30%"></i></div><span>30%</span></div>
+          <div class="bar-row"><span data-i18n="pillar.2">Create + Build</span><div class="progress"><i style="width:25%"></i></div><span>25%</span></div>
+          <div class="bar-row"><span data-i18n="pillar.3">Study Smart</span><div class="progress"><i style="width:20%"></i></div><span>20%</span></div>
+          <div class="bar-row"><span data-i18n="pillar.4">Safe + Responsible</span><div class="progress"><i style="width:15%"></i></div><span>15%</span></div>
+          <div class="bar-row"><span data-i18n="pillar.5">Community</span><div class="progress"><i style="width:10%"></i></div><span>10%</span></div>
+        </div>
+        <div class="card" style="background:var(--tint-lime);border:0">
+          <h3 data-i18n="rhythm.week">Starter week</h3>
+          <ul class="tick-list">
+            <li data-i18n="rhythm.1">2 short videos (30–60 sec, hook in the first 2 seconds)</li>
+            <li data-i18n="rhythm.2">1 carousel: Hook → Explanation → Example → Try it → Save / share / enroll</li>
+            <li data-i18n="rhythm.3">1 parent / community update</li>
+          </ul>
+          <p class="form-note" data-i18n="rhythm.note">Large Arabic captions, no tiny text, end every video with one practical action.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="business">
+    <div class="container">
+      <h2 data-i18n="biz.h2">Audience, KPIs &amp; risks</h2>
+      <div class="grid-3 mt">
+        <div class="card"><h3 data-i18n="biz.aud.h">Who we serve</h3>
+          <ul class="tick-list">
+            <li data-i18n="biz.aud.1"><b>Students 6–18:</b> explore, make things, show progress</li>
+            <li data-i18n="biz.aud.2"><b>Parents:</b> confidence, clarity, safe learning, real skills</li>
+            <li data-i18n="biz.aud.3"><b>Schools:</b> outcomes, responsible use, curriculum fit</li>
+          </ul></div>
+        <div class="card"><h3 data-i18n="biz.kpi.h">Early KPIs to track</h3>
+          <ul class="tick-list">
+            <li data-i18n="biz.kpi.1">Waitlist sign-ups per week, by program and age group</li>
+            <li data-i18n="biz.kpi.2">Waitlist → trial class conversion</li>
+            <li data-i18n="biz.kpi.3">Content reach and saves per post; top-performing pillar</li>
+            <li data-i18n="biz.kpi.4">Parent Q&amp;A questions (feeds the FAQ)</li>
+            <li data-i18n="biz.kpi.5">School enquiries and pilot workshops booked</li>
+          </ul></div>
+        <div class="card"><h3 data-i18n="biz.risk.h">Key risks</h3>
+          <ul class="tick-list">
+            <li data-i18n="biz.risk.1"><b>Name conflict:</b> trademark not yet searched (blocker)</li>
+            <li data-i18n="biz.risk.2"><b>Child safety:</b> consent, data minimisation, account eligibility</li>
+            <li data-i18n="biz.risk.3"><b>Over-promising:</b> avoid "master AI overnight" claims</li>
+            <li data-i18n="biz.risk.4"><b>Handle / domain loss</b> if registered late</li>
+          </ul></div>
+      </div>
+      <h3 class="mt-lg" data-i18n="biz.next.h">Recommended next steps for the website</h3>
+      <ol style="padding-inline-start:22px">
+        <li data-i18n="biz.next.1">Set <code>contactEmail</code> and connect a form endpoint in <code>js/config.js</code>.</li>
+        <li data-i18n="biz.next.2">Add real pricing, schedule and course details to each program once confirmed.</li>
+        <li data-i18n="biz.next.3">Add a Privacy Policy and Parental Consent page (reviewed by a legal professional).</li>
+        <li data-i18n="biz.next.4">Replace placeholder logos with the final SVG masters after clearance.</li>
+        <li data-i18n="biz.next.5">Add analytics only with a cookie/consent approach suitable for a child-focused service.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/launch.js"></script>
+</body>
+</html>

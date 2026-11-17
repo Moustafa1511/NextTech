@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social Studio | NexTech Academy</title>
+  <meta name="description" content="Internal tool: create on-brand NexTech Academy posts, covers and thumbnails at exact platform sizes.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#063F42">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="studio" data-title-key="title.studio">
+<main id="main">
+  <section class="page-hero">
+    <span class="cube c1" aria-hidden="true"></span>
+    <div class="container">
+      <span class="eyebrow" style="color:var(--lime)" data-i18n="studio.eyebrow">Team tool</span>
+      <h1 data-i18n="studio.h1">Social <em>Studio</em></h1>
+      <p data-i18n="studio.lead">Make on-brand posts at the exact platform sizes. Colours, logo, type and the hero characters are locked to the brand system, so you only change the lesson text.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container studio">
+      <form class="form" id="controls" onsubmit="return false">
+        <div class="field">
+          <label for="fmt" data-i18n="studio.format">Format</label>
+          <select id="fmt">
+            <option value="1080x1350">Instagram portrait · 1080×1350</option>
+            <option value="1080x1080">Instagram square · 1080×1080</option>
+            <option value="1080x1920">Reel / TikTok / Short cover · 1080×1920</option>
+            <option value="1280x720">YouTube thumbnail · 1280×720</option>
+            <option value="1920x1080">Slide · 1920×1080</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="theme" data-i18n="studio.theme">Post type</label>
+          <select id="theme">
+            <option value="idea">One big idea (teal + lime)</option>
+            <option value="explain">Explain + try (violet + yellow)</option>
+            <option value="challenge">Challenge (teal + blue)</option>
+            <option value="build">Project (midnight + lime)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="lang" data-i18n="studio.language">Text language</label>
+          <select id="lang"><option value="en">English</option><option value="ar">العربية (RTL)</option></select>
+        </div>
+        <div class="field"><label for="tag" data-i18n="studio.keyword">Keyword capsule</label><input type="text" id="tag" value="AI 101" maxlength="22"></div>
+        <div class="field"><label for="headline" data-i18n="studio.headline">Headline</label><textarea id="headline" rows="2" maxlength="60">What is AI?</textarea></div>
+        <div class="field"><label for="sub" data-i18n="studio.sub">Supporting line</label><input type="text" id="sub" value="Learn / Build / Create" maxlength="60"></div>
+        <div class="field"><label class="check"><input type="checkbox" id="chars" checked><span data-i18n="studio.chars">Show hero characters (learners + robot + cubes)</span></label></div>
+        <div class="field"><label class="check"><input type="checkbox" id="tagline"><span data-i18n="studio.tagline">Show tagline (covers &amp; presentations only)</span></label></div>
+        <button class="btn btn-teal" id="dl" type="button" data-i18n="studio.download">Download PNG</button>
+        <p class="form-status" id="dlstatus" role="status" aria-live="polite"></p>
+        <div class="field mt">
+          <label for="alt" data-i18n="studio.alt">Alt text (copy it into the post)</label>
+          <textarea id="alt" rows="3" readonly></textarea>
+        </div>
+      </form>
+      <div>
+        <div class="canvas-wrap"><canvas id="cv" width="1080" height="1350" role="img" aria-label="Post preview"></canvas></div>
+        <p class="form-note mt" data-i18n="studio.note">Keep one idea per post, titles on the left, characters on the right or bottom, and never put text over faces. If the download button shows an error, open the site through a local server (see README).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container" style="max-width:860px">
+      <h2 data-i18n="cap.h2">Caption blueprint</h2>
+      <p class="lead" data-i18n="cap.lead">Fill the five steps; copy the finished caption. The same structure works for posts, scripts and lesson plans.</p>
+      <form class="form mt" id="capform" onsubmit="return false">
+        <div class="field"><label for="c1">01 · Hook <span class="muted">(one question or student problem)</span></label><input type="text" id="c1" placeholder="Ever wondered how your phone recognises your voice?"></div>
+        <div class="field"><label for="c2">02 · Explain <span class="muted">(one idea, no jargon)</span></label><textarea id="c2" rows="2"></textarea></div>
+        <div class="field"><label for="c3">03 · Example <span class="muted">(homework, a game, a daily task)</span></label><textarea id="c3" rows="2"></textarea></div>
+        <div class="field"><label for="c4">04 · Activity <span class="muted">(a small action to do today)</span></label><textarea id="c4" rows="2"></textarea></div>
+        <div class="field"><label for="c5">05 · Safety + CTA <span class="muted">(verify AI outputs; save, share or ask a parent)</span></label><textarea id="c5" rows="2">Always double-check what AI tells you. Save this post and try it with a parent!</textarea></div>
+        <button class="btn btn-teal" type="button" id="cpcap" data-i18n="cap.copy">Copy caption</button>
+        <p class="form-status" id="capstatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>
