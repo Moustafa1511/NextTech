@@ -11,8 +11,17 @@
     const note = $('o-note');
     note.textContent = '';
 
-    if (conv !== null && (conv < 0 || conv > 100)) { note.textContent = 'Conversion must be between 0 and 100.'; note.className = 'form-status err'; }
-    else note.className = 'form-status';
+    const invalid = ids.map($).find(input => !input.validity.valid);
+    if (invalid) {
+      note.textContent = invalid.id === 'c-conv'
+        ? 'Conversion must be between 0 and 100.'
+        : 'Enter non-negative numbers and use whole numbers for seats and enquiries.';
+      note.className = 'form-status err';
+      ['o-enrol', 'o-rev', 'o-cost', 'o-surplus', 'o-cpl', 'o-cac', 'o-be'].forEach(id => { $(id).textContent = '—'; });
+      $('o-surplus').style.color = '';
+      return;
+    }
+    note.className = 'form-status';
 
     // Enrolled = min(seats, enquiries × conversion)
     let enrol = null;

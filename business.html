@@ -36,9 +36,9 @@
         <tbody>
           <tr>
             <td><b>1. Flagship course</b></td>
-            <td>A) One flagship course first<br>B) Juniors and Teens together<br>C) Labs / projects only</td>
-            <td><b>A.</b> Launch one flagship: NexTech Teens (13–18), AI for studying plus a first build project. Juniors is the second product, after the first cohort.</td>
-            <td>One strong cohort gives testimonials and proof. Two programmes split a small team and budget. Target ages are not yet confirmed.</td>
+            <td>A) One flagship course first<br>B) Juniors and Teens together</td>
+            <td><b>A · Confirmed in the launch strategy.</b> Start with one in-person AI and coding course for beginners ages 12–15 in Mansoura.</td>
+            <td>The first cohort will provide evidence about student learning and parent feedback before the academy expands.</td>
           </tr>
           <tr>
             <td><b>2. Launch window</b></td>
@@ -80,15 +80,13 @@
         <div class="card"><h3>Customer segments</h3>
           <ul class="tick-list">
             <li><b>Parents (buyers):</b> confidence, safety, future-ready skills</li>
-            <li><b>Students 13–18 (users, flagship):</b> study help, projects, independence</li>
-            <li><b>Students 6–12 (later):</b> playful introduction</li>
+            <li><b>First-cohort students, ages 12–15:</b> beginners building an interactive project</li>
             <li><b>Schools (later):</b> workshops, curriculum fit</li>
           </ul></div>
         <div class="card"><h3>Revenue streams</h3>
           <ul class="tick-list">
             <li>Term cohort fees (main)</li>
             <li>Mid-year / holiday intensive camps</li>
-            <li>Labs project sprints (after a first course)</li>
             <li>School workshops (later, contract-based)</li>
           </ul>
           <p class="form-note">Prices: not yet set. No revenue is assumed.</p></div>
@@ -210,12 +208,12 @@
         <form class="form" id="calc-form" onsubmit="return false">
           <div class="grid-2" style="gap:14px">
             <div class="field"><label for="c-seats">Seat cap per cohort</label><input type="number" min="0" id="c-seats" inputmode="numeric"></div>
-            <div class="field"><label for="c-price">Price per student (EGP)</label><input type="number" min="0" id="c-price" inputmode="decimal"></div>
+            <div class="field"><label for="c-price">Price per student (EGP)</label><input type="number" min="0" step="any" id="c-price" inputmode="decimal"></div>
             <div class="field"><label for="c-leads">Enquiries (leads) per cohort</label><input type="number" min="0" id="c-leads" inputmode="numeric"></div>
-            <div class="field"><label for="c-conv">Enquiry → enrolled (%)</label><input type="number" min="0" max="100" id="c-conv" inputmode="decimal"></div>
-            <div class="field"><label for="c-instr">Instructor cost per cohort (EGP)</label><input type="number" min="0" id="c-instr" inputmode="decimal"></div>
-            <div class="field"><label for="c-venue">Venue / platform / tools per cohort (EGP)</label><input type="number" min="0" id="c-venue" inputmode="decimal"></div>
-            <div class="field"><label for="c-mkt">Marketing budget per cohort (EGP)</label><input type="number" min="0" id="c-mkt" inputmode="decimal"></div>
+            <div class="field"><label for="c-conv">Enquiry → enrolled (%)</label><input type="number" min="0" max="100" step="any" id="c-conv" inputmode="decimal"></div>
+            <div class="field"><label for="c-instr">Instructor cost per cohort (EGP)</label><input type="number" min="0" step="any" id="c-instr" inputmode="decimal"></div>
+            <div class="field"><label for="c-venue">Venue / platform / tools per cohort (EGP)</label><input type="number" min="0" step="any" id="c-venue" inputmode="decimal"></div>
+            <div class="field"><label for="c-mkt">Marketing budget per cohort (EGP)</label><input type="number" min="0" step="any" id="c-mkt" inputmode="decimal"></div>
           </div>
         </form>
         <div class="card" aria-live="polite">
@@ -336,7 +334,7 @@
           <p class="form-note">Likes and followers are not counted as success.</p></div>
         <div class="card"><h3>Questions to answer next</h3>
           <ol style="padding-inline-start:20px">
-            <li>Which age group is the flagship: 13–15, 16–18, or both?</li>
+            <li>Which session times work for families of students ages 12–15?</li>
             <li>What is the seat cap, and who teaches?</li>
             <li>What is the starting budget for the next 60 days?</li>
           </ol>

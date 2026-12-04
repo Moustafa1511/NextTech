@@ -10,12 +10,13 @@ window.NEXTECH = {
   formEndpoint: '',
   contactEmail: 'hello@example.com',   // TODO: replace with the real academy mailbox once the domain is confirmed
 
-  // Example only (availability NOT verified). Replace once handles are confirmed.
+  // Public academy social profiles. Leave unused channels empty.
   social: {
-    instagram: '',   // e.g. 'https://instagram.com/nextech.academy'
+    instagram: 'https://www.instagram.com/nextech1254/',
     tiktok: '',
     youtube: '',
-    facebook: ''
+    facebook: 'https://www.facebook.com/profile.php?id=61596803693832'
   },
-  whatsapp: ''       // e.g. '201000000000' (digits only, with country code) – shows a WhatsApp button when set
+  phone: '0150 150 9899',      // public mobile number in Egyptian local or international format
+  whatsapp: '201501509899'    // public WhatsApp number as digits only, including country code
 };

@@ -35,9 +35,11 @@
 
   function drawCharacters(W, H, theme, landscape) {
     const th = THEMES[theme];
-    const dh = landscape ? H * 0.94 : H * (H > W * 1.5 ? 0.46 : 0.5);
-    const dw = dh * (CROP.w / CROP.h);
-    const dx = W - dw * (landscape ? 0.94 : 0.98), dy = H - dh;
+    const aspect = CROP.w / CROP.h;
+    const targetHeight = landscape ? H * 0.94 : H * (H > W * 1.5 ? 0.46 : 0.5);
+    const dh = Math.min(targetHeight, W / aspect);
+    const dw = dh * aspect;
+    const dx = W - dw * (landscape ? 0.94 : 1), dy = H - dh;
     const off = document.createElement('canvas'); off.width = Math.ceil(dw); off.height = Math.ceil(dh);
     const o = off.getContext('2d');
     o.drawImage(hero, CROP.x, CROP.y, CROP.w, CROP.h, 0, 0, dw, dh);

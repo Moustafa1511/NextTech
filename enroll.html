@@ -3,89 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Join the Waitlist | NexTech Academy</title>
-  <meta name="description" content="Join the NexTech Academy waitlist for AI and programming classes for ages 6–18.">
-  <meta name="theme-color" content="#063F42">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="robots" content="noindex">
+  <title>Apply Now | NexTech Academy</title>
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/styles.css">
+  <script>
+    location.replace('join.html' + location.search + '#apply');
+  </script>
 </head>
-<body data-page="enroll" data-title-key="title.enroll">
-<main id="main">
-  <section class="page-hero">
-    <span class="cube c1" aria-hidden="true"></span>
-    <div class="container">
-      <span class="eyebrow" style="color:var(--lime)" data-i18n="enr.eyebrow">Waitlist</span>
-      <h1 data-i18n="enr.h1">Be first in the <em>next generation</em></h1>
-      <p data-i18n="enr.lead">Leave your details and we will contact you with dates, formats and course information as soon as they are confirmed. No payment is taken here.</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container" style="max-width:760px">
-      <form class="form" id="waitlist" novalidate>
-        <div class="field">
-          <label for="who" data-i18n="enr.who">I am a</label>
-          <select id="who" name="role" required>
-            <option value="parent" data-i18n="enr.who.parent">Parent / guardian</option>
-            <option value="school" data-i18n="enr.who.school">School or organisation</option>
-            <option value="teen" data-i18n="enr.who.teen">Student 16+ (with guardian knowledge)</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="name" data-i18n="enr.name">Your name</label>
-          <input type="text" id="name" name="name" autocomplete="name" required>
-        </div>
-        <div class="grid-2" style="gap:18px">
-          <div class="field">
-            <label for="email" data-i18n="enr.email">Email</label>
-            <input type="email" id="email" name="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="phone" data-i18n="enr.phone">Phone / WhatsApp (optional)</label>
-            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
-          </div>
-        </div>
-        <div class="grid-2" style="gap:18px">
-          <div class="field">
-            <label for="program" data-i18n="enr.program">Program of interest</label>
-            <select id="program" name="program">
-              <option value="juniors" data-i18n="enr.p.juniors">Juniors (ages 6–12)</option>
-              <option value="teens" data-i18n="enr.p.teens">Teens (ages 13–18)</option>
-              <option value="labs" data-i18n="enr.p.labs">Labs (projects + challenges)</option>
-              <option value="community" data-i18n="enr.p.community">Community (events)</option>
-              <option value="unsure" data-i18n="enr.p.unsure">Not sure yet</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="age" data-i18n="enr.age">Child's age group</label>
-            <select id="age" name="age_group">
-              <option value="6-8">6–8</option><option value="9-12">9–12</option>
-              <option value="13-15">13–15</option><option value="16-18">16–18</option>
-              <option value="n/a" data-i18n="enr.age.na">Not applicable (school)</option>
-            </select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="msg" data-i18n="enr.msg">Questions or notes (optional)</label>
-          <textarea id="msg" name="message" rows="4" placeholder="Please do not include your child's full name or other private details."></textarea>
-          <p class="form-note" data-i18n="enr.msg.note">Please do not include your child's full name or other private details.</p>
-        </div>
-        <div class="hp" aria-hidden="true"><label>Leave blank <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-        <div class="field">
-          <label class="check"><input type="checkbox" id="consent" name="consent" required>
-            <span data-i18n="enr.consent">I am the parent/guardian (or authorised school representative) and agree to be contacted about NexTech Academy. We only use these details to reply to you.</span></label>
-        </div>
-        <button class="btn btn-teal" type="submit" data-i18n="enr.submit">Join the waitlist</button>
-        <p class="form-status" id="status" role="status" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
+<body>
+<main class="section container">
+  <h1>Apply Now</h1>
+  <p><a href="join.html#apply">Open the application form</a></p>
+  <p lang="ar" dir="rtl"><a href="join.html?lang=ar#apply">افتح نموذج التقديم</a></p>
 </main>
-<script src="js/config.js"></script>
-<script src="js/layout.js"></script>
-<script src="js/i18n.js"></script>
-<script src="js/form.js"></script>
 </body>
 </html>

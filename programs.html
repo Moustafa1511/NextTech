@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Programs | NexTech Academy</title>
-  <meta name="description" content="NexTech Juniors (6–12), Teens (13–18), Labs and Community: AI and programming programs for young learners.">
+  <meta name="description" content="Explore NexTech Juniors and NexTech Teens, our AI and programming programs, and the wider AGYAL learning community.">
   <meta name="theme-color" content="#063F42">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -16,22 +16,68 @@
   <section class="page-hero">
     <span class="cube c1" aria-hidden="true"></span>
     <div class="container">
-      <span class="eyebrow" style="color:var(--lime)" data-i18n="prog.eyebrow">One academy, four families</span>
-      <h1 data-i18n="prog.h1">Programs for every <em>stage</em> of curiosity</h1>
-      <p data-i18n="prog.lead">Every course shows its program, suitable age, level, objectives, duration, prerequisite and an enrollment contact, so you always know what you are signing up for.</p>
+      <h1 data-i18n="prog.h1">Programs</h1>
+      <p data-i18n="prog.lead">Our first course is a four-week, in-person introduction to AI and coding for beginners ages 12–15 in Mansoura.</p>
+      <div class="btn-row">
+        <a class="btn btn-lime" href="#course-plan" data-i18n="join.plan.cta">See the course plan</a>
+        <a class="btn btn-ghost" href="join.html#apply" data-i18n="cta.waitlist">Apply Now</a>
+      </div>
     </div>
   </section>
 
-  <section class="section">
+  <section class="section join-section" id="course-plan" aria-labelledby="course-title">
     <div class="container">
+      <h2 id="course-title" data-i18n="join.plan.title">Course Plan</h2>
+      <p class="lead" data-i18n="join.plan.lead">Two 90-minute sessions per week. No coding experience is required. Students bring their own laptops.</p>
+      <div class="grid-2 mt">
+        <article class="week join-week">
+          <span class="eyebrow" data-i18n="join.week.1">Week 1</span>
+          <h3 data-i18n="join.week.1.title">Explore AI safely</h3>
+          <ol class="join-sessions">
+            <li data-i18n="join.session.1">Get started with safety rules and explore project ideas.</li>
+            <li data-i18n="join.session.2">Ask clear questions, compare AI answers, and fact-check a claim.</li>
+          </ol>
+        </article>
+        <article class="week join-week">
+          <span class="eyebrow" data-i18n="join.week.2">Week 2</span>
+          <h3 data-i18n="join.week.2.title">Learn coding basics</h3>
+          <ol class="join-sessions" start="3">
+            <li data-i18n="join.session.3">Use sequences, events, and conditions in a simple activity.</li>
+            <li data-i18n="join.session.4">Build a starter prototype and change how it responds.</li>
+          </ol>
+        </article>
+        <article class="week join-week">
+          <span class="eyebrow" data-i18n="join.week.3">Week 3</span>
+          <h3 data-i18n="join.week.3.title">Build a project</h3>
+          <ol class="join-sessions" start="5">
+            <li data-i18n="join.session.5">Choose a project and sketch its screen and logic.</li>
+            <li data-i18n="join.session.6">Build the project with guided AI support.</li>
+          </ol>
+        </article>
+        <article class="week join-week">
+          <span class="eyebrow" data-i18n="join.week.4">Week 4</span>
+          <h3 data-i18n="join.week.4.title">Test, improve, and present</h3>
+          <ol class="join-sessions" start="7">
+            <li data-i18n="join.session.7">Test the project with a classmate and fix bugs.</li>
+            <li data-i18n="join.session.8">Present the finished project and explain how it works.</li>
+          </ol>
+        </article>
+      </div>
+      <p class="mt muted" data-i18n="join.projects">Example projects include an interactive quiz, a study planner, or digital flashcards.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2 data-i18n="home.prog.h2">Our programs</h2>
+      <p class="lead" data-i18n="prog.future">NexTech Juniors and NexTech Teens offer hands-on learning in AI and programming through projects suited to each learner’s level.</p>
 
       <article class="card program juniors" id="juniors" style="margin-bottom:22px">
         <div class="grid-2" style="gap:36px">
           <div>
-            <span class="age" data-i18n="prog.juniors.age">Ages 6–12</span>
+            <span class="age" data-i18n="prog.juniors.focus">AI and coding basics</span>
             <h2 style="margin-bottom:.2em">NexTech JUNIORS</h2>
             <p data-i18n="prog.juniors.long">Playful first steps: meet the friendly robot, learn what "smart" machines can and cannot do, and build tiny projects with blocks, stories and games. No experience needed.</p>
-            <a class="btn btn-teal btn-sm" href="enroll.html?program=juniors" data-i18n="cta.interest">Register interest</a>
           </div>
           <div>
             <h3 data-i18n="prog.learn">What students do</h3>
@@ -49,10 +95,9 @@
       <article class="card program teens" id="teens" style="margin-bottom:22px">
         <div class="grid-2" style="gap:36px">
           <div>
-            <span class="age" data-i18n="prog.teens.age">Ages 13–18</span>
+            <span class="age" data-i18n="prog.teens.focus">AI and coding projects</span>
             <h2 style="margin-bottom:.2em">NexTech TEENS</h2>
             <p data-i18n="prog.teens.long">Useful skills for school and beyond: use AI to study smarter, write effective prompts, and learn real programming to build apps, websites and automations.</p>
-            <a class="btn btn-teal btn-sm" href="enroll.html?program=teens" data-i18n="cta.interest">Register interest</a>
           </div>
           <div>
             <h3 data-i18n="prog.learn">What students do</h3>
@@ -67,33 +112,13 @@
         </div>
       </article>
 
-      <article class="card program labs" id="labs" style="margin-bottom:22px">
-        <div class="grid-2" style="gap:36px">
-          <div>
-            <span class="age" data-i18n="prog.labs.age">Projects + challenges</span>
-            <h2 style="margin-bottom:.2em">NexTech LABS</h2>
-            <p data-i18n="prog.labs.long">Short, project-based sprints for students who want to make something real: a game, a chatbot, a study helper, a small app. Mentors guide, students build.</p>
-            <a class="btn btn-teal btn-sm" href="enroll.html?program=labs" data-i18n="cta.interest">Register interest</a>
-          </div>
-          <div>
-            <h3 data-i18n="prog.learn">What students do</h3>
-            <ul class="tick-list">
-              <li data-i18n="prog.labs.l1">Plan, build and present a finished project</li>
-              <li data-i18n="prog.labs.l2">Take part in friendly team challenges</li>
-              <li data-i18n="prog.labs.l3">Document work in a simple portfolio</li>
-            </ul>
-            <p class="form-note" data-i18n="prog.prereq.labs">Prerequisite: completion of a Juniors or Teens course, or mentor approval.</p>
-          </div>
-        </div>
-      </article>
-
       <article class="card program community" id="community">
         <div class="grid-2" style="gap:36px">
           <div>
             <span class="age" data-i18n="prog.community.age">Events + belonging</span>
-            <h2 style="margin-bottom:.2em">NexTech COMMUNITY</h2>
+            <h2 style="margin-bottom:.2em" data-i18n="title.agyal">Agyal Community</h2>
             <p data-i18n="prog.community.long">Parent-safe events, workshops and showcases where students share what they built and families see real progress.</p>
-            <a class="btn btn-teal btn-sm" href="enroll.html?program=community" data-i18n="cta.interest">Register interest</a>
+            <a class="btn btn-teal btn-sm" href="community.html" data-i18n="agyal.link">Explore Agyal</a>
           </div>
           <div>
             <h3 data-i18n="prog.learn">What students do</h3>
@@ -108,27 +133,11 @@
     </div>
   </section>
 
-  <section class="section alt">
-    <div class="container">
-      <div class="center">
-        <span class="eyebrow" data-i18n="prog.topics.eyebrow">What we teach</span>
-        <h2 data-i18n="prog.topics.h2">Five content pillars</h2>
-      </div>
-      <div class="mt" style="max-width:760px;margin-inline:auto">
-        <div class="bar-row"><span data-i18n="pillar.1">AI Simply</span><div class="progress"><i style="width:30%"></i></div><span>30%</span></div>
-        <div class="bar-row"><span data-i18n="pillar.2">Create + Build</span><div class="progress"><i style="width:25%"></i></div><span>25%</span></div>
-        <div class="bar-row"><span data-i18n="pillar.3">Study Smart</span><div class="progress"><i style="width:20%"></i></div><span>20%</span></div>
-        <div class="bar-row"><span data-i18n="pillar.4">Safe + Responsible</span><div class="progress"><i style="width:15%"></i></div><span>15%</span></div>
-        <div class="bar-row"><span data-i18n="pillar.5">Community</span><div class="progress"><i style="width:10%"></i></div><span>10%</span></div>
-      </div>
-    </div>
-  </section>
-
   <section class="section">
     <div class="container center">
-      <h2 data-i18n="prog.cta.h2">Not sure where to start?</h2>
-      <p class="lead" data-i18n="prog.cta.p">Tell us your child's age and interests and we will suggest the right program.</p>
-      <a class="btn btn-teal" href="enroll.html" data-i18n="cta.waitlist">Join the waitlist</a>
+      <h2 data-i18n="prog.cta.h2">Interested in the first course?</h2>
+      <p class="lead" data-i18n="prog.cta.p">Parents and guardians can apply for the first cohort.</p>
+      <a class="btn btn-teal" href="join.html#apply" data-i18n="cta.waitlist">Apply Now</a>
     </div>
   </section>
 </main>

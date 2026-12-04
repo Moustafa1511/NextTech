@@ -8,8 +8,9 @@
   const nav = [
     ['index.html', 'home', 'nav.home', 'Home'],
     ['programs.html', 'programs', 'nav.programs', 'Programs'],
+    ['community.html', 'community', 'nav.community', 'Community'],
     ['parents.html', 'parents', 'nav.parents', 'For Parents'],
-    ['enroll.html', 'enroll', 'nav.enroll', 'Join the Waitlist']
+    ['join.html', 'join', 'nav.join', 'Join Us']
   ];
   const team = [
     ['brand.html', 'brand', 'nav.brand', 'Brand Kit'],
@@ -46,7 +47,7 @@
         <div>
           <span class="on-dark">${logo('on-dark')}</span>
           <p style="margin-top:14px" data-i18n="brand.tagline">The Next Generation of Intelligence.</p>
-          <p data-i18n="footer.about">AI and programming for ages 6–18: easy to understand, safe to explore, practical to use.</p>
+          <p data-i18n="footer.about">Our first AI and coding course is for beginners ages 12–15.</p>
         </div>
         <div>
           <h4 data-i18n="footer.explore">Explore</h4>
